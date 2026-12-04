@@ -1,0 +1,10 @@
+name: festim-tds
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - festim=2.2rc2
+  - matplotlib
+  - numpy
+  - c-compiler
+  - cxx-compiler
